@@ -1,0 +1,94 @@
+This is a standard template for creating a new Dockerfile for BioDocker (see example in bottom):
+
+## Header
+
+Every Dockerfile must have a header with the following items:
+
+* Dockerfile Version: This is a single-number version system (ex: v1, v2, v3 ...). Every change in the file must increase the version number in 1.
+
+* Software: The name of the software installed inside the container. This can be a little tricky because some software demand libraries or dependencies. In this case the idea is to describe the "principal" software of the container, or the reason for  built it.
+
+* Software Version: The version of the software installed.
+
+* Base Image: All containers are based on a specific GNU/Linux system. There is no preference for a specific OS flavor.
+
+Example of a Dockerfile header:
+
+
+	#################################################################
+	# Dockerfile
+	#
+	# Version:          1
+	# Software:         Comet
+	# Software Version: 2015020
+	# Base Image:       Ubuntu
+	#################################################################
+
+## Image Setting
+
+The next element is the base image and any configuration to the system you are installing:
+
+
+	# Set the base image to Ubuntu
+	FROM ubuntu:latest
+
+	# Set noninterative mode
+	ENV DEBIAN_FRONTEND noninteractive
+
+
+In the example above the Base Image is defined as Ubuntu, and the version is set to the latest release. Next comes a setting to the DEBAIN_FRONTEND variable where we set to disable warnings from apt when not working on interactive environments. This avoids several warnings to appear during the system configuration.
+
+
+## Installation
+
+The installation area is where you instructions to build the software will be defined. Here is the correct place to put Dockerfile syntax and system commands.
+
+
+	################## BEGIN INSTALLATION ######################
+
+	RUN apt-get update -y 
+	RUN apt-get upgrade -y
+
+	ADD comet.2015020.linux.exe /
+
+	RUN chmod +x comet.2015020.linux.exe
+
+	ENTRYPOINT ["/comet.2015020.linux.exe"]
+
+	##################### INSTALLATION END #####################
+
+## Siganture
+
+The last element is the File Author/ Maintainer signature. By default the Dockerfile only accepts one MAINTAINER tag. This will be the place the original author name. After updates are added to the file, the contributors name should appear in the following way:
+
+    # File Author / Maintainer
+    MAINTAINER Felipe da Veiga Leprevost <felipe@leprevost.com.br>
+    # Modified by Yasset Perez-Riverol. 7edf3b0
+
+The number after Yasset name is the 7 first digits of the commit.
+
+Bellow is the complete example of a BioDocker Dockerfile:
+
+	#################################################################
+	# Dockerfile
+	#
+	# Version:          
+	# Software:         
+	# Software Version: 
+	# Base Image:       
+	#################################################################
+
+	# Set the base image to Ubuntu
+	FROM
+
+	# Set noninterative mode
+	# ENV DEBIAN_FRONTEND noninteractive
+
+	################## BEGIN INSTALLATION ##########################
+
+
+
+	##################### INSTALLATION END #########################
+
+	# File Author / Maintainer
+
