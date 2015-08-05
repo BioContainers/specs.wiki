@@ -11,3 +11,5 @@ In order to deploy a new Docker project with your software you must follow this 
 5. Check if everything is OK with Travis results.
 
 6. Send a message to the <felipe@leprevost.com.br> or @leprevost, so I can create the automatic build system on DockerHub ( this will allow people to search for the container using docker search).
+
+7. Spread the news!
