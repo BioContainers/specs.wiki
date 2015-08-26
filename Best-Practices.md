@@ -1,4 +1,9 @@
 # Best Practices
+## Language Specific
+### Python
+* Use requirements.txt instead of listing dependencies
+* Define library versions
+
 ## Optimization
 * Use environment variables to avoid repeating yourself
 
