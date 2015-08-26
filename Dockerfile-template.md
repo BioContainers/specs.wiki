@@ -14,81 +14,94 @@ Every Dockerfile must have a header with the following items:
 
 Example of a Dockerfile header:
 
+```
+#################################################################
+# Dockerfile
+#
+# Version:          1
+# Software:         Comet
+# Software Version: 2015020
+# Base Image:       Ubuntu:12.04
+# Build Cmd:        docker build -t biodckr/comet 2015020/.
+# Pull Cmd:         docker pull biodckr/comet
+# Run Cmd:          docker run biodckr/comet <options> <files>
+#################################################################
+```
 
-	#################################################################
-	# Dockerfile
-	#
-	# Version:          1
-	# Software:         Comet
-	# Software Version: 2015020
-	# Base Image:       Ubuntu
-	#################################################################
+## Siganture
+The second element is the File Author/ Maintainer signature. By default the Dockerfile only accepts one MAINTAINER tag. This will be the place the original author name. After updates are added to the file, the contributors name should appear in the following way:
+
+```
+# File Author / Maintainer
+MAINTAINER Felipe da Veiga Leprevost <felipe@leprevost.com.br>
+# Modified by Yasset Perez-Riverol. 7edf3b0
+```
+
+The number after Yasset name is the 7 first digits of the commit.
+
 
 ## Image Setting
 
 The next element is the base image and any configuration to the system you are installing:
 
+```
+# Set the base image to Ubuntu
+FROM ubuntu:14.04
 
-	# Set the base image to Ubuntu
-	FROM ubuntu:latest
+# Set noninterative mode
+ENV DEBIAN_FRONTEND noninteractive
+```
 
-	# Set noninterative mode
-	ENV DEBIAN_FRONTEND noninteractive
-
-
-In the example above the Base Image is defined as Ubuntu, and the version is set to the latest release. Next comes a setting to the DEBAIN_FRONTEND variable where we set to disable warnings from apt when not working on interactive environments. This avoids several warnings to appear during the system configuration.
+In the example above the Base Image is defined as Ubuntu, and the version is set to the latest LTS (Long Term Support) release. Next comes a setting to the DEBAIN_FRONTEND variable where we set to disable warnings from apt (package manager) when not working on interactive environments. This avoids several warnings to appear during the system configuration.
 
 
 ## Installation
 
 The installation area is where you instructions to build the software will be defined. Here is the correct place to put Dockerfile syntax and system commands.
 
+```
+################## BEGIN INSTALLATION ######################
 
-	################## BEGIN INSTALLATION ######################
+RUN apt-get clean all && apt-get update -y && apt-get upgrade -y
 
-	RUN apt-get update -y 
-	RUN apt-get upgrade -y
+ADD comet.2015020.linux.exe /
 
-	ADD comet.2015020.linux.exe /
+RUN chmod +x comet.2015020.linux.exe
 
-	RUN chmod +x comet.2015020.linux.exe
+ENTRYPOINT ["/comet.2015020.linux.exe"]
 
-	ENTRYPOINT ["/comet.2015020.linux.exe"]
+##################### INSTALLATION END #####################
+```
 
-	##################### INSTALLATION END #####################
+Commands should be merged whenever possible in order to create less intermediate images.
 
-## Siganture
-
-The last element is the File Author/ Maintainer signature. By default the Dockerfile only accepts one MAINTAINER tag. This will be the place the original author name. After updates are added to the file, the contributors name should appear in the following way:
-
-    # File Author / Maintainer
-    MAINTAINER Felipe da Veiga Leprevost <felipe@leprevost.com.br>
-    # Modified by Yasset Perez-Riverol. 7edf3b0
-
-The number after Yasset name is the 7 first digits of the commit.
 
 Bellow is the complete example of a BioDocker Dockerfile:
+```
+#################################################################
+# Dockerfile
+#
+# Version:          
+# Software:         
+# Software Version: 
+# Base Image:       
+# Build Cmd:        
+# Pull Cmd:         
+# Run Cmd:          
+#################################################################
 
-	#################################################################
-	# Dockerfile
-	#
-	# Version:          
-	# Software:         
-	# Software Version: 
-	# Base Image:       
-	#################################################################
+# File Author / Maintainer
+MAINTAINER 
 
-	# Set the base image to Ubuntu
-	FROM
+# Set the base image to Ubuntu
+FROM
 
-	# Set noninterative mode
-	# ENV DEBIAN_FRONTEND noninteractive
+# Set noninterative mode
+# ENV DEBIAN_FRONTEND noninteractive
 
-	################## BEGIN INSTALLATION ##########################
+################## BEGIN INSTALLATION ##########################
 
 
+##################### INSTALLATION END #########################
 
-	##################### INSTALLATION END #########################
-
-	# File Author / Maintainer
-
+```
