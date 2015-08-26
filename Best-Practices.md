@@ -1,3 +1,6 @@
+# Best Practices
+##
+
 ## Useful Links
 https://github.com/veggiemonk/awesome-docker#optimizing-images
 
