@@ -1,7 +1,7 @@
 This is a standard template for creating a new Dockerfile for BioDocker (see example in bottom):
 
 ## Header
-**Please always follow the [[good practices|Good-practices]] and help pages ([[Using input and Output files|Using-input--and-Output-files]]) information.**
+**Please always follow the [[best practices|Best-practices]] and help pages ([[Using input and Output files|Using-input--and-Output-files]]) information.**
 
 Every Dockerfile must have a header with the following items:
 
