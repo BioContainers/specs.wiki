@@ -1,4 +1,4 @@
-# Welcome to the BioDocker wiki!
+# Welcome to the BioDocker specification wiki!
 
 Here you will find instructions and guidelines on how to use and contribute to BioDocker.
 
