@@ -102,7 +102,7 @@ RUN apt-get update && apt-get install -y wget
 while this one generates a 90 MB image:
 ```
 FROM debian:wheezy
-RUN apt-get update && apt-get install -y wget && apt-get clean && apt-get purge && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y wget && apt-get clean && apt-get purge && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 ```
 
 * Pin package versions
