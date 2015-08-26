@@ -14,6 +14,20 @@
 
 * ENV: In order to make new software easier to run, you can use ENV to update the PATH environment variable for the software your container installs. For example, ENV PATH /usr/local/nginx/bin:$PATH will ensure that CMD [“nginx”] just works. The ENV instruction is also useful for providing required environment variables specific to services you wish to containerize, such as Postgres’s PGDATA.
 
+* Use environment variables to avoid repeating yourself
+
+This is a trick I picked up from reading the Dockerfile (link) of the "official" node.js docker image. As an aside, this Dockerfile is great. My only criticism is that it sits on top of a huge buildpack-deps (link) image, with all sorts of things I don't want or need.
+
+You can define environment variables with ENV and then reference them in subsequent RUN commands. Below, I've paraphrased an excerpt from the linked Dockerfile:
+
+```
+ENV NODE_VERSION 0.10.32
+
+RUN curl -SLO "http://nodejs.org/dist/v$NODE_VERSION/node-v$NODE_VERSION-linux-x64.tar.gz" \
+    && tar -xzf "node-v$NODE_VERSION-linux-x64.tar.gz" -C /usr/local --strip-components=1 \
+    && rm "node-v$NODE_VERSION-linux-x64.tar.gz"
+```
+
 * USER: If a service can run without privileges, use USER to change to a non-root user. Start by creating the user and group in the Dockerfile with something like 
 ```
 RUN groupadd -r postgres && useradd -r -g postgres postgres.
@@ -114,7 +128,7 @@ RUN apt-get update && apt-get install -y wget
 while this one generates a 90 MB image:
 ```
 FROM debian:wheezy
-RUN apt-get update && apt-get install -y wget && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y wget && apt-get clean && apt-get purge && rm -rf /var/lib/apt/lists/*
 ```
 
 * Pin package versions
@@ -129,6 +143,7 @@ Versions:
 # apt-get install redis-server=2:2.4.14-1
 ```
 
+* Map log files outside
 
 ## Volumes
 
