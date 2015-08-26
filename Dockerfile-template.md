@@ -64,7 +64,7 @@ The installation area is where you instructions to build the software will be de
 
 ```
 ################## BEGIN INSTALLATION ######################
-
+# UPDATE APT, INSTALL PREREQUISITES AND CLEAN CACHE
 RUN apt-get clean all && \
 apt-get update -y && \
 apt-get upgrade -y && \
@@ -73,24 +73,33 @@ apt-get clean && \
 apt-get purge && \
 rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 
-RUN useradd --create-home --shell /bin/bash biodocker && \
-    echo `echo "biodocker\nbiodocker\n" | passwd biodocker` && \
-    adduser biodocker sudo
+# ADD BIODOCKER USER WITH PASSWORD BIODOCKER
+RUN useradd --create-home --shell /bin/bash --user-group --uid 1001 --groups sudo,fuse biodocker && \
+    echo `echo "biodocker\nbiodocker\n" | passwd biodocker`
 
+# CHANGE USER
 USER biodocker
 
+# ADD FILES
 ADD comet.2015020.linux.exe /
 
+# RUN COMMANDS
 RUN chmod +x /comet.2015020.linux.exe
 
+# CHANGE WORKDIR TO /DATA
 WORKDIR /data
 
+# DEFINE DEFAULT COMMAND
 CMD ["/comet.2015020.linux.exe"]
 
+# DEFINE VOLUMES
+VOLUME [ "/data"   ]
+VOLUME [ "/config" ]
 ##################### INSTALLATION END #####################
 ```
 
-Commands should be merged whenever possible in order to create less intermediate images.
+* Commands should be merged whenever possible in order to create less intermediate images.
+* A biodocker user (id 1001) should be created so that applications are not run as root
 
 
 Bellow is the complete example of a BioDocker Dockerfile:
