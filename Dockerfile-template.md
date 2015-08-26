@@ -1,6 +1,7 @@
 This is a standard template for creating a new Dockerfile for BioDocker (see example in bottom):
 
 ## Header
+**Please always follow the [[good practices|Good-practices]] and help pages ([[Using input and Output files|Using-input--and-Output-files]]) information.**
 
 Every Dockerfile must have a header with the following items:
 
@@ -11,6 +12,8 @@ Every Dockerfile must have a header with the following items:
 * Software Version: The version of the software installed.
 
 * Base Image: All containers are based on a specific GNU/Linux system. There is no preference for a specific OS flavor.
+
+* Docker commands: Commands used to build, pull and run the docker image
 
 Example of a Dockerfile header:
 
