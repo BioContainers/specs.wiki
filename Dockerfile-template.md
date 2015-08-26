@@ -24,7 +24,7 @@ Example of a Dockerfile header:
 # Version:          1
 # Software:         Comet
 # Software Version: 2015020
-# Base Image:       Ubuntu:12.04
+# Base Image:       Ubuntu:14.04
 # Build Cmd:        docker build -t biodckr/comet 2015020/.
 # Pull Cmd:         docker pull biodckr/comet
 # Run Cmd:          docker run biodckr/comet <options> <files>
