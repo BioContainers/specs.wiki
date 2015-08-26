@@ -1,1 +1,1 @@
-footer
+[Containers](https://github.com/BioDocker/containers) | [Page](http://biodocker.org/) | [Specifications](https://github.com/BioDocker/biodocker)  
