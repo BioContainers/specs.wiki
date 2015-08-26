@@ -65,13 +65,27 @@ The installation area is where you instructions to build the software will be de
 ```
 ################## BEGIN INSTALLATION ######################
 
-RUN apt-get clean all && apt-get update -y && apt-get upgrade -y
+RUN apt-get clean all && \
+apt-get update -y && \
+apt-get upgrade -y && \
+apt-get install wget && \
+apt-get clean && \
+apt-get purge && \
+rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
+
+RUN useradd --create-home --shell /bin/bash biodocker && \
+    echo `echo "biodocker\nbiodocker\n" | passwd biodocker` && \
+    adduser biodocker sudo
+
+USER biodocker
 
 ADD comet.2015020.linux.exe /
 
-RUN chmod +x comet.2015020.linux.exe
+RUN chmod +x /comet.2015020.linux.exe
 
-ENTRYPOINT ["/comet.2015020.linux.exe"]
+WORKDIR /data
+
+CMD ["/comet.2015020.linux.exe"]
 
 ##################### INSTALLATION END #####################
 ```
@@ -102,9 +116,9 @@ FROM
 # Set noninterative mode
 # ENV DEBIAN_FRONTEND noninteractive
 
-################## BEGIN INSTALLATION ##########################
+################### BEGIN INSTALLATION ##########################
 
 
-##################### INSTALLATION END #########################
+################### INSTALLATION END   ##########################
 
 ```
