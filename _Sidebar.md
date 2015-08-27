@@ -1,6 +1,7 @@
 * [[Home|Home]]
 * [General contribution guidelines](https://github.com/BioDocker/biodocker/blob/master/CONTRIBUTING.md)
 * [[Deploy a new project|Deploying-a-new-Project]]
+* [[BioDocker Base Image|BioDocker Base Image]]
 * Dockerfile
  * [[Best practices|Best-Practices]]
  * [[Dockerfile template|Dockerfile-template]]
