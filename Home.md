@@ -12,3 +12,4 @@ Here you will find instructions and guidelines on how to use and contribute to B
  * Help
    * [[using input and output files|Using-input--and-Output-files]]
 * Examples
+ * [[Running DIA Umpire Pipeline]]
