@@ -9,4 +9,4 @@
  * Help
    * [[using input and output files|Using-input--and-Output-files]]
 * Examples
- * [[Running the DIA Umpire Pipeline]]
+ * [[Running DIA Umpire Pipeline]]
