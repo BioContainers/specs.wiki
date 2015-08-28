@@ -11,3 +11,4 @@ Here you will find instructions and guidelines on how to use and contribute to B
  * [[Project folder organization|Project organization]]
  * Help
    * [[using input and output files|Using-input--and-Output-files]]
+* Examples
