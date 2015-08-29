@@ -116,18 +116,18 @@ Bellow is the complete example of a BioDocker Dockerfile:
 # Run Cmd:          
 #################################################################
 
-# File Author / Maintainer
-MAINTAINER 
-
-# Set the base image to Ubuntu
+# Set the base image
 FROM
 
 # Set noninterative mode
-# ENV DEBIAN_FRONTEND noninteractive
+ENV DEBIAN_FRONTEND noninteractive
 
 ################### BEGIN INSTALLATION ##########################
 
 
 ################### INSTALLATION END   ##########################
+
+# File Author / Maintainer
+MAINTAINER 
 
 ```
