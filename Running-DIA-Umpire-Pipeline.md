@@ -12,7 +12,7 @@ The DIA-Umpire container has the following programs installed:
 
 ## What do you need
 
-Before start, you will need Docker installed on your computer. There are several ways to run Docker, go to the oficial [website](https://docs.docker.com/installation/) and follow the instructions on how to install it.
+Before start, you will need Docker installed on your computer. There are several ways to run Docker, go to the official [website](https://docs.docker.com/installation/) and follow the instructions on how to install it.
 In order to make this analysis you will need:
 
 * converted raw files.
