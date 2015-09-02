@@ -1,6 +1,6 @@
 In order to deploy a new Docker project with your software you must follow this steps:
 
-1. [Set your directory](https://github.com/BioDocker/specifications/wiki/Project-organization) with the necessary files.
+1. [Setup your directory](https://github.com/BioDocker/specifications/wiki/Project-organization) with the necessary files.
 
 2. [Create a Dockerfile](https://github.com/BioDocker/specifications/wiki/Dockerfile-template) following the general guidelines.
 
