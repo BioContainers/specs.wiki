@@ -2,7 +2,7 @@
 
  * LICENSE - Standard Apache license v2.0
    * https://github.com/BioDocker/biodocker/blob/master/LICENSE
-   * This is the license of your Docker work, not necessarily from the program inside
+     * This is the license of your Docker work, not necessarily from the program inside
 
  * README.md file containing general instructions
    * E.g.: https://github.com/BioDocker/biodocker/blob/master/README.md
