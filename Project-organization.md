@@ -9,7 +9,7 @@
 
  * ~~Travis-CL file: this files remains hidden and it contains the instructions for the build test.~~
 
-2. There must have only one directory like this for each Software. 
+2. There must be only one directory like this for each Software. 
 
 3. Inside, each version of the software will have its own directory containing the Dockerfile and the necessary files. 
 
