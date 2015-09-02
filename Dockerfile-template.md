@@ -66,12 +66,12 @@ The installation area is where you instructions to build the software will be de
 ################## BEGIN INSTALLATION ######################
 # UPDATE APT, INSTALL PREREQUISITES AND CLEAN CACHE
 RUN apt-get clean all && \
-apt-get update -y && \
-apt-get upgrade -y && \
-apt-get install wget && \
-apt-get clean && \
-apt-get purge && \
-rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
+    apt-get update -y && \
+    apt-get upgrade -y && \
+    apt-get install wget && \
+    apt-get clean && \
+    apt-get purge && \
+    rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 
 # ADD BIODOCKER USER WITH PASSWORD BIODOCKER
 RUN useradd --create-home --shell /bin/bash --user-group --uid 1001 --groups sudo,fuse biodocker && \
