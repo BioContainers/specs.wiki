@@ -53,11 +53,11 @@ RUN acb && \
 Here’s an example from the buildpack-deps image:
 ```
 RUN apt-get update && apt-get install -y \
-  bzr \
-  cvs \
-  git \
-  mercurial \
-  subversion
+    bzr \
+    cvs \
+    git \
+    mercurial \
+    subversion
 ```
 
 * Don't install build tools without good reason: 
