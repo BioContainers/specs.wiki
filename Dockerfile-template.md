@@ -37,10 +37,10 @@ RUN apt-get clean all && \
     rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 
 # ADD FILES
-ADD comet.2015020.linux.exe /home/biodocker/bin
+ADD comet.2015020.linux.exe /home/biodocker/bin/
 
 # RUN COMMANDS
-RUN chmod +x /home/biodocker/comet.2015020.linux.exe
+RUN chmod +x /home/biodocker/bin/comet.2015020.linux.exe
 ##################### INSTALLATION END #####################
 
 
@@ -108,10 +108,10 @@ RUN apt-get clean all && \
     rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 
 # ADD FILES
-ADD comet.2015020.linux.exe /home/biodocker/bin
+ADD comet.2015020.linux.exe /home/biodocker/bin/
 
 # RUN COMMANDS
-RUN chmod +x /home/biodocker/comet.2015020.linux.exe
+RUN chmod +x /home/biodocker/bin/comet.2015020.linux.exe
 #################### END INSTALLATION #########################
 ```
 
