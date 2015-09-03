@@ -33,8 +33,8 @@ RUN acb && cbd && bde
 or:
 ```
 RUN acb && \
-cbd && \
-bde
+    cbd && \
+    bde
 ```
 
 * Whenever possible, reuse the same base image and use a LTS (Long Term Support) image preferably (Ubuntu 12.04 or 14.04)
