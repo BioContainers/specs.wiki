@@ -2,7 +2,7 @@ BioDocker project is using a custom base image for most of its containers. The i
 
 ## Image name and versions
 
-`biodckr/biodocker:latest`
+[biodckr/biodocker:latest](https://github.com/BioDocker/containers/blob/master/base/Dockerfile)
 
 ## Core Software and Packages
 
