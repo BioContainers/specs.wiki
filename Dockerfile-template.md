@@ -48,10 +48,6 @@ WORKDIR /data
 # DEFINE DEFAULT COMMAND
 CMD ["comet.2015020.linux.exe"]
 
-# DEFINE VOLUMES
-VOLUME [ "/data"   ]
-VOLUME [ "/config" ]
-
 ##################### INSTALLATION END #####################
 
 # File Author / Maintainer
@@ -110,10 +106,6 @@ WORKDIR /data
 # DEFINE DEFAULT COMMAND
 CMD ["comet.2015020.linux.exe"]
 
-# DEFINE VOLUMES
-VOLUME [ "/data"   ]
-VOLUME [ "/config" ]
-
 #################### END INSTALLATION #########################
 ```
 
@@ -122,7 +114,7 @@ VOLUME [ "/config" ]
 * If possible, add the program to /usr/bin, otherwise, add to /home/biodocker/bin and 
 * return to the regular USER
 * change the WORKDIR to the data folder
-* set the VOLUMEs to be exported
+* set the VOLUMEs to be exported (/data and /config are exported by default by the base image)
 * EXPOSE ports (if necessary)
 
 
