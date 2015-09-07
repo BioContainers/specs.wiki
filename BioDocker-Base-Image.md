@@ -8,3 +8,6 @@ BioDocker project is using a custom base image for most of its containers. The i
 
 * wget
 * zip
+* curl
+* fuse
+* git
