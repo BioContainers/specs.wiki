@@ -11,22 +11,19 @@ Bellow is the complete example of a BioDocker Dockerfile:
 # Software:         Comet
 # Software Version: 2015020
 # Base Image:       biodckr/biodocker
-# Build Cmd:        docker build -t biodckr/comet 2015020/.
+# Build Cmd:        docker build --rm -t biodckr/comet 2015020/.
 # Pull Cmd:         docker pull biodckr/comet
-# Run Cmd:          docker run biodckr/comet <options> <files>
+# Run Cmd:          docker run --rm biodckr/comet <options> <files>
 #################################################################
 
 # Set the base image to Ubuntu
 FROM biodckr/biodocker
 
-# File Author / Maintainer
-MAINTAINER Felipe da Veiga Leprevost <felipe@leprevost.com.br>
-# Modified by Yasset Perez-Riverol. 7edf3b0
-
 # Change user to root
 USER root
 
 ################## BEGIN INSTALLATION ######################
+
 # UPDATE APT, INSTALL PREREQUISITES AND CLEAN CACHE
 RUN apt-get clean all && \
     apt-get update -y && \
@@ -41,10 +38,7 @@ ADD comet.2015020.linux.exe /home/biodocker/bin/
 
 # RUN COMMANDS
 RUN chmod +x /home/biodocker/bin/comet.2015020.linux.exe
-##################### INSTALLATION END #####################
 
-
-################ BEGIN POST-INSTALLATION ###################
 # Change user to back to biodocker
 USER biodocker
 
@@ -57,7 +51,12 @@ CMD ["comet.2015020.linux.exe"]
 # DEFINE VOLUMES
 VOLUME [ "/data"   ]
 VOLUME [ "/config" ]
-################# END POST-INSTALLATION ####################
+
+##################### INSTALLATION END #####################
+
+# File Author / Maintainer
+MAINTAINER Felipe da Veiga Leprevost <felipe@leprevost.com.br>
+# Modified by Yasset Perez-Riverol. 7edf3b0
 ```
 
 ## Header
@@ -80,24 +79,13 @@ The next element is the base image and any configuration to the system you are i
 
 In the example above the Base Image is defined as biodckr/biodocker which is based on ubuntu latest LTS (Long Term Support) release and kept up to date with updates.
 
-## Signature - MAINTAINER
-
-The File Author/ Maintainer signature. By default the Dockerfile only accepts one MAINTAINER tag. This will be the place the original author name. After updates are added to the file, the contributors name should appear in commented lines.
-
-```
-# File Author / Maintainer
-MAINTAINER Felipe da Veiga Leprevost <felipe@leprevost.com.br>
-# Modified by Yasset Perez-Riverol. 7edf3b0
-```
-
-The number after Yasset name is the 7 first digits of the commit.
-
 ## Installation - RUN
 
 The installation area is where you instructions to build the software will be defined. Here is the correct place to put Dockerfile syntax and system commands.
 
 ```
 ################### BEGIN INSTALLATION ########################
+
 # UPDATE APT, INSTALL PREREQUISITES AND CLEAN CACHE
 RUN apt-get clean all && \
     apt-get update -y && \
@@ -112,17 +100,7 @@ ADD comet.2015020.linux.exe /home/biodocker/bin/
 
 # RUN COMMANDS
 RUN chmod +x /home/biodocker/bin/comet.2015020.linux.exe
-#################### END INSTALLATION #########################
-```
 
-* Commands should be merged with '&& \' whenever possible in order to create less intermediate images.
-* A biodocker user has been created (id 1001) so that applications are not run as root.
-* If possible, add the program to /usr/bin, otherwise, add to /home/biodocker/bin and 
-
-## Post-installation
-
-```
-################ BEGIN POST-INSTALLATION ###################
 # Change user to back to biodocker
 USER biodocker
 
@@ -135,11 +113,27 @@ CMD ["comet.2015020.linux.exe"]
 # DEFINE VOLUMES
 VOLUME [ "/data"   ]
 VOLUME [ "/config" ]
-################# END POST-INSTALLATION ####################
+
+#################### END INSTALLATION #########################
 ```
 
-Here you should:
+* Commands should be merged with '&& \' whenever possible in order to create less intermediate images.
+* A biodocker user has been created (id 1001) so that applications are not run as root.
+* If possible, add the program to /usr/bin, otherwise, add to /home/biodocker/bin and 
 * return to the regular USER
 * change the WORKDIR to the data folder
 * set the VOLUMEs to be exported
 * EXPOSE ports (if necessary)
+
+
+## Signature - MAINTAINER
+
+The File Author/ Maintainer signature. By default the Dockerfile only accepts one MAINTAINER tag. This will be the place the original author name. After updates are added to the file, the contributors name should appear in commented lines.
+
+```
+# File Author / Maintainer
+MAINTAINER Felipe da Veiga Leprevost <felipe@leprevost.com.br>
+# Modified by Yasset Perez-Riverol. 7edf3b0
+```
+
+The number after Yasset name is the 7 first digits of the commit.
