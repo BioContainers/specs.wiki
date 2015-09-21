@@ -10,5 +10,5 @@
    * [[using input and output files|Using-input--and-Output-files]]
 * Examples
  * [[Running DIA Umpire Pipeline]]
-*Governance
+* Governance
  * [[DockerHub Setup]]
