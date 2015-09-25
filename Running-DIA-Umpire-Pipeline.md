@@ -17,6 +17,7 @@ In order to make this analysis you will need:
 
 * converted raw files.
 * a fasta file for the database search.
+* parameter files for the pipeline (see below)
 
 ## Getting the container
 
