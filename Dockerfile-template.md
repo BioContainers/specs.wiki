@@ -10,19 +10,21 @@ Bellow is the complete example of a BioDocker Dockerfile:
 # Version:          1
 # Software:         Comet
 # Software Version: 2015020
+# Provides:         Comet 2015020
+# Tags:             Proteomics
 # Base Image:       biodckr/biodocker
-# Build Cmd:        docker build --rm -t biodckr/comet 2015020/.
+# Build Cmd:        docker build --rm -t biodckrdev/comet 2015020/.
 # Pull Cmd:         docker pull biodckr/comet
-# Run Cmd:          docker run --rm biodckr/comet <options> <files>
+# Run Cmd:          docker run --rm -it biodckrdev/comet <options> <files>
 #################################################################
 
-# Set the base image to Ubuntu
+# Set the base image to biodocker base image
 FROM biodckr/biodocker
+
+################## BEGIN INSTALLATION ######################
 
 # Change user to root
 USER root
-
-################## BEGIN INSTALLATION ######################
 
 # UPDATE APT, INSTALL PREREQUISITES AND CLEAN CACHE
 RUN apt-get clean all && \
@@ -39,7 +41,7 @@ ADD comet.2015020.linux.exe /home/biodocker/bin/
 # RUN COMMANDS
 RUN chmod +x /home/biodocker/bin/comet.2015020.linux.exe
 
-# Change user to back to biodocker
+# CHANGE USER BACK TO BIODOCKER
 USER biodocker
 
 # CHANGE WORKDIR TO /DATA
@@ -65,7 +67,11 @@ Every Dockerfile must have a header with the following items:
 
 * Software Version: The version of the software installed.
 
-* Base Image: All containers are based on a specific GNU/Linux system. There is no preference for a specific OS flavor but, to reduce disk usage, we recommend to use ubuntu:14.04 (LTS) or our own biodkr/biodocker
+* Provides: List of programs provided separated by vertical bars (|)
+
+* Tags: Program tags (Proteomics, Genomics, Transcriptomics, Metabolomics, etc)
+
+* Base Image: All containers are based on a specific GNU/Linux system. There is no preference for a specific OS flavor but, to reduce disk usage, we recommend to use our own biodkr/biodocker image.
 
 * Docker commands: Commands used to build, pull and run the docker image
 
@@ -81,6 +87,9 @@ The installation area is where you instructions to build the software will be de
 
 ```
 ################### BEGIN INSTALLATION ########################
+
+# Change user to root
+USER root
 
 # UPDATE APT, INSTALL PREREQUISITES AND CLEAN CACHE
 RUN apt-get clean all && \
@@ -109,9 +118,9 @@ CMD ["comet.2015020.linux.exe"]
 #################### END INSTALLATION #########################
 ```
 
-* Commands should be merged with '&& \' whenever possible in order to create less intermediate images.
+* Commands should be merged with '&& \' whenever possible in order to create fewer intermediate images.
 * A biodocker user has been created (id 1001) so that applications are not run as root.
-* If possible, add the program to /usr/bin, otherwise, add to /home/biodocker/bin and 
+* If possible, add the program to /usr/bin, otherwise, add to /home/biodocker/bin
 * return to the regular USER
 * change the WORKDIR to the data folder
 * set the VOLUMEs to be exported (/data and /config are exported by default by the base image)
