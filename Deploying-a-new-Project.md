@@ -1,16 +1,18 @@
 In order to deploy a new Docker project with your software you must follow this steps:
 
-1. [Setup your directory](https://github.com/BioDocker/specifications/wiki/Project-organization) with the necessary files.
+1. Clone our [Sandbox](https://github.com/BioDocker/sandbox) repository
 
-2. [Create a Dockerfile](https://github.com/BioDocker/specifications/wiki/Dockerfile-template) following the general guidelines.
+2. Create a folder to your program with the necessary files following our [guidelines](https://github.com/BioDocker/specifications/wiki/Project-organization).
 
-3. Build the container in your own computer and test the image. If it works properly, then you may follow.
+3. [Create a Dockerfile](https://github.com/BioDocker/specifications/wiki/Dockerfile-template) following the general guidelines.
 
-4. Push the container to the BioDocker GitHub account following our contribution guidelines: 
+4. Build the container in your own computer and test the image. If it works properly, then you may follow.
+
+5. Push the container to your fork of our Sandbox and create an pull request following our contribution guidelines: 
  * https://github.com/BioDocker/biodocker/blob/master/CONTRIBUTING.md
 
-5. ~~Check if everything is OK with Travis results.~~
+ * If you can't do that, send a message to the <biodockers@gmail.com> so that we can help you adding your program.
 
-6. Send a message to the <biodockers@gmail.com>, so that an automatic build system on DockerHub can be created ( this will allow people to search for the container using docker search).
+6. Upon acceptance, we will create an <a href="https://docs.docker.com/docker-hub/builds/">automatic build</a> on DockerHub (this will allow people to search for the container using docker search).
 
 7. Spread the news!
