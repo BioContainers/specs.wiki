@@ -10,8 +10,10 @@ Bellow is the complete example of a BioDocker Dockerfile:
 # Version:          1
 # Software:         Comet
 # Software Version: 2015020
-# Provides:         Comet 2015020
+# Description:      basic local alignment search tool
+# Website:          http://comet-ms.sourceforge.net/
 # Tags:             Proteomics
+# Provides:         Comet 2015020
 # Base Image:       biodckr/biodocker
 # Build Cmd:        docker build --rm -t biodckrdev/comet 2015020/.
 # Pull Cmd:         docker pull biodckr/comet
@@ -67,9 +69,18 @@ Every Dockerfile must have a header with the following items:
 
 * Software Version: The version of the software installed.
 
-* Provides: List of programs provided separated by vertical bars (|)
+* Description:      Single line description of the tool
 
-* Tags: Program tags (Proteomics, Genomics, Transcriptomics, Metabolomics, etc)
+* Website:          URL(s) for the program developer separated by vertical bars (|)
+
+* Tags: Program tags separated by vertical bars (|)
+ - Genomics
+ - Protemomics
+ - Transcriptomics
+ - Metabolomics
+ - General
+
+* Provides: List of programs provided separated by vertical bars (|)
 
 * Base Image: All containers are based on a specific GNU/Linux system. There is no preference for a specific OS flavor but, to reduce disk usage, we recommend to use our own biodkr/biodocker image.
 
