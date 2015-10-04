@@ -18,6 +18,8 @@ Bellow is the complete example of a BioDocker Dockerfile:
 # Build Cmd:        docker build --rm -t biodckrdev/comet 2015020/.
 # Pull Cmd:         docker pull biodckr/comet
 # Run Cmd:          docker run --rm -it biodckrdev/comet <options> <files>
+# Extra:            Extra information
+# Extra:            with new lines if necessary
 #################################################################
 
 # Set the base image to biodocker base image
@@ -85,6 +87,8 @@ Every Dockerfile must have a header with the following items:
 * Base Image: All containers are based on a specific GNU/Linux system. There is no preference for a specific OS flavor but, to reduce disk usage, we recommend to use our own biodkr/biodocker image.
 
 * Docker commands: Commands used to build, pull and run the docker image
+
+* Extra: Extra information. this tag can appear multiple times
 
 ## Image Setting - FROM
 
