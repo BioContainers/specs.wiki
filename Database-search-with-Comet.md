@@ -19,10 +19,6 @@ Back to the tutorial... Lets download the containers we need. Run the following 
 
 `$ docker pull biodckr/comet`
 
-`$ docker pull biodckr/peptideprophet`
-
-`$ docker pull biodckr/proteinprophet`
-
 
 ## Running Comet
 
