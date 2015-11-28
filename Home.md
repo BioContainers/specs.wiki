@@ -12,6 +12,7 @@ Here you will find instructions and guidelines on how to use and contribute to B
 * Help
  * [[Using input and output files|Using-input--and-Output-files]]
 * Examples
+ * [[Database search with Comet]]
  * [[Protein identification with Comet, PeptideProphet and ProteinProphet]]
  * [[Running DIA Umpire Pipeline]]
 * Governance
