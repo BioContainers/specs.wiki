@@ -9,13 +9,13 @@ This are the files I'm using for this tutorial:
 
 I'm placing all these files inside a folder called /home/felipe/workspace/
 
-## Preparing the Containers
+## Preparing the Container
 
-The Docker containers wee need are already available to use via Biodocker project. The main goal of this project is to provide ready-to-use containers with bioinformatics software inside. For this tutorial we are going to download 3 containers; Comet and both Prophets.
+The Docker container wee need is already available to use via Biodocker project. The main goal of this project is to provide ready-to-use containers with bioinformatics software inside. For this tutorial we are going to download 3 containers; Comet and both Prophets.
 
 _If you are not familiar with Docker, you should read the material from the original project website. In short words, containers are analogous to virtual machines, except that they do not contain a whole operating system inside. In practical terms we have an isolated lightweight environment with a private file system. Software inside a container can be accessed through command line using the docker daemon._
 
-Back to the tutorial... Lets download the containers we need. Run the following commands, one by one (depending on your configuration, you may need to use sudo for executing commands with the docker daemon):
+Back to the tutorial... Lets download the containers we need. Run the following commands (depending on your configuration, you may need to use sudo for executing commands with the docker daemon):
 
 `$ docker pull biodckr/comet`
 
