@@ -9,8 +9,8 @@ Here you will find instructions and guidelines on how to use and contribute to B
  * [[Best practices|Best-Practices]]
  * [[Dockerfile template|Dockerfile-template]]
  * [[Project folder organization|Project organization]]
- * Help
-   * [[using input and output files|Using-input--and-Output-files]]
+* Help
+ * [[Using input and output files|Using-input--and-Output-files]]
 * Examples
  * [[Protein identification with Comet, PeptideProphet and ProteinProphet]]
  * [[Running DIA Umpire Pipeline]]
