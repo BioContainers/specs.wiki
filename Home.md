@@ -12,6 +12,7 @@ Here you will find instructions and guidelines on how to use and contribute to B
  * Help
    * [[using input and output files|Using-input--and-Output-files]]
 * Examples
+ * [[Protein identification with Comet, PeptideProphet and ProteinProphet using BioDocker containers]]
  * [[Running DIA Umpire Pipeline]]
 * Governance
  * [[DockerHub Setup]]
