@@ -50,6 +50,7 @@ After running this command you will see a new file in the folder called comet.pa
 In this case I will just change two parameters:
 
 `database_name = /data/database.fa`
+
 `decoy_search = 1`
 
 Remember that the files inside the container are actually inside a folder called /data/, so that's how we are going to pass the file location to the programs.
