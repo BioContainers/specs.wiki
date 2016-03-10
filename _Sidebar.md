@@ -10,5 +10,6 @@
    * [[using input and output files|Using-input--and-Output-files]]
 * Examples
  * [[Running DIA Umpire Pipeline]]
+ * [[Genome Mapping and SNP Calling]]
 * Governance
  * [[DockerHub Setup]]
