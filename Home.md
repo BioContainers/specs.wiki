@@ -3,7 +3,7 @@
 Here you will find instructions and guidelines on how to use and contribute to BioDocker.
 
 * [General contribution guidelines](https://github.com/BioDocker/biodocker/blob/master/CONTRIBUTING.md)
-* How to [[Deploy a new project|Deploying-a-new-Project]]
+* [[Deploying a new project|Deploying-a-new-Project]]
 * [[BioDocker Base Image|BioDocker Base Image]]
 * [[DockerHub Automated Build Resources]]
 * Dockerfile
