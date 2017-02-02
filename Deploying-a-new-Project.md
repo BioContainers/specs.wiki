@@ -6,7 +6,7 @@ In order to deploy a new Docker project with your software you must follow this 
 
 3. [Create a Dockerfile](https://github.com/BioDocker/specifications/wiki/Dockerfile-template) following the general guidelines.
 
-4. Build the container in your own computer and test the image. If it works properly, then you may follow.
+4. [Build the container](https://github.com/BioContainers/specs/wiki/Building-a-container) in your own computer and test the image. If it works properly, then you may follow.
 
 5. Push the container to your fork of our Sandbox and create an pull request following our contribution guidelines: 
  * https://github.com/BioDocker/biodocker/blob/master/CONTRIBUTING.md
