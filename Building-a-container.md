@@ -2,7 +2,7 @@ After having your Docker file, properly designed as indicated by the [[Dockerfil
 
 In order to process the container we are going to use the docker build command:
 
-`$docker build -t biocontainers/MySoftware /home/user/MySoftware/`
+`docker build -t biocontainers/MySoftware /home/user/MySoftware/`
 
 We will only need to use one flag (-t) that will receive the name of the image and the container. Every image has a namespace and proper name, in our case, the namespace points to the biocontainers, and the software name is MySoftware.
 
