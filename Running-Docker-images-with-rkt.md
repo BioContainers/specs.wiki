@@ -12,6 +12,6 @@ According to the original documentation :
 
 > As with Docker, alternative registries can be used by specifying the registry as part of the image reference. For example, the following command will fetch an nginx Docker image hosted on quay.io:
 
-`# rkt --insecure-options=image fetch docker://quay.io/zanui/nginx`
+`# rkt --insecure-options=image fetch docker://quay.io/biocontainers/blast`
 
 Since the BioContainers images have no difference from traditional ones, you can use also use `rkt` to manage and execute the containers.
