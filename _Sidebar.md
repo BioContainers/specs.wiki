@@ -13,6 +13,6 @@
  * [[Protein identification with Comet, PeptideProphet and ProteinProphet]]
  * [[Running DIA Umpire Pipeline]]
  * [[Genome Mapping and SNP Calling]]
- * [[Running Docker images with rkt]]
+ * [[Running BioContainers images with rkt]]
 * Governance
  * [[DockerHub Setup]]
