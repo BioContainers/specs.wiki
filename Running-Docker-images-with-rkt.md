@@ -12,4 +12,4 @@ According to the original documentation :
 
 `# rkt --insecure-options=image fetch docker://quay.io/zanui/nginx`
 
-Since the BioContainers images have no difference from tradiional ones, you can use also use `rkt` to manage and execute the containers.
+Since the BioContainers images have no difference from traditional ones, you can use also use `rkt` to manage and execute the containers.
