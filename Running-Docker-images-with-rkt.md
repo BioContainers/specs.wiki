@@ -2,7 +2,9 @@
 
 It is also possible to run Docker-based images with `rkt`. Since there is no signature verification, the only difference relies on the running sintaxe:
 
-`# rkt --insecure-options=image run docker://redis`
+To reference a Docker image, use the `docker://` prefix when fetching or running images.
+
+`# rkt --insecure-options=image run docker://biocontainers/comet`
 
 According to the original documentation :
 
