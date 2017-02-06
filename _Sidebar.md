@@ -12,5 +12,6 @@
 * Examples
  * [[Running DIA Umpire Pipeline]]
  * [[Genome Mapping and SNP Calling]]
+ * [[Running Docker images with rkt]]
 * Governance
  * [[DockerHub Setup]]
