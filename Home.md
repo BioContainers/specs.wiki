@@ -1,8 +1,7 @@
-# Welcome to the BioDocker specification wiki!
+# Welcome to the BioContainers specification wiki!
 
-Here you will find instructions and guidelines on how to use and contribute to BioDocker.
+Here you will find instructions and guidelines on how to use and contribute to BioContainers.
 
-* [General contribution guidelines](https://github.com/BioDocker/biodocker/blob/master/CONTRIBUTING.md)
 * [[Deploying a new project|Deploying-a-new-Project]]
 * [[BioDocker Base Image|BioDocker Base Image]]
 * [[DockerHub Automated Build Resources]]
