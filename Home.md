@@ -16,4 +16,3 @@ Here you will find instructions and guidelines on how to use and contribute to B
  * [[Protein identification with Comet, PeptideProphet and ProteinProphet]]
  * [[Running DIA Umpire Pipeline]]
  * [[Genome Mapping and SNP Calling]]
- * [[Running BioContainers images with rkt]]
