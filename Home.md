@@ -2,10 +2,7 @@
 
 Here you will find instructions and guidelines on how to use and contribute to BioContainers.
 
-* [[DockerHub Automated Build Resources]]
-* Dockerfile
- * [[Best practices|Best-Practices]]
- * [[Dockerfile template|Dockerfile-template]]
+
  * [[Project folder organization|Project organization]]
 * Examples
  * [[Database search with Comet]]
