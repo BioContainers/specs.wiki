@@ -1,1 +1,1 @@
-Documentation here biocontainers.pro/docs/
+Documentation here http://biocontainers.pro/docs/
